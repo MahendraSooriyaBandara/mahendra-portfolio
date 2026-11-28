@@ -1,12 +1,13 @@
 {
   "version": 1,
   "createdAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-11-27T11:41:01.570Z",
+  "updatedAt": "2026-11-28T14:25:04.405Z",
   "currentMonth": "2026-11",
   "currentFingerprints": [
     "4f1f5e51f4ba6539",
     "e92e6d83e5a975f7",
-    "3b957fdc5b709e75"
+    "3b957fdc5b709e75",
+    "c940ae28d0146e5b"
   ],
   "monthly": {
     "2026-07": {
@@ -26,10 +27,10 @@
       "pageviews": 3
     },
     "2026-11": {
-      "unique": 3,
-      "pageviews": 3
+      "unique": 4,
+      "pageviews": 4
     }
   },
-  "totalUnique": 38,
-  "totalPageviews": 54
+  "totalUnique": 39,
+  "totalPageviews": 55
 }
